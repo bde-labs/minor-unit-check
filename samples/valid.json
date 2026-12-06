@@ -1,0 +1,158 @@
+{
+  "records": [
+    {
+      "id": "usd",
+      "date": "2025-12-31",
+      "currency": "USD",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "12.34",
+      "minor": 1234
+    },
+    {
+      "id": "jpy",
+      "date": "2025-12-31",
+      "currency": "JPY",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "500",
+      "minor": 500
+    },
+    {
+      "id": "bhd",
+      "date": "2025-12-31",
+      "currency": "BHD",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "1.234",
+      "minor": 1234
+    },
+    {
+      "id": "clf",
+      "date": "2025-12-31",
+      "currency": "CLF",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "1.2345",
+      "minor": 12345
+    },
+    {
+      "id": "iqd",
+      "date": "2025-12-31",
+      "currency": "IQD",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "1234.567",
+      "minor": 1234567
+    },
+    {
+      "id": "display",
+      "date": "2025-12-31",
+      "currency": "USD",
+      "table": "cldr:49",
+      "kind": "display",
+      "major": "12.34",
+      "rounding": "half_up"
+    },
+    {
+      "id": "bgn",
+      "date": "2025-12-31",
+      "currency": "BGN",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "1.00",
+      "minor": 100
+    },
+    {
+      "id": "eur",
+      "date": "2026-01-02",
+      "currency": "EUR",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "1.00",
+      "minor": 100
+    },
+    {
+      "id": "conv1",
+      "date": "2025-12-31",
+      "currency": "BGN",
+      "table": "iso4217:2026-09-17",
+      "kind": "convert",
+      "major": "100.00",
+      "rounding": "half_up",
+      "stated": {
+        "target_currency": "EUR",
+        "major": "51.13"
+      }
+    },
+    {
+      "id": "conv2",
+      "date": "2025-12-31",
+      "currency": "BGN",
+      "table": "iso4217:2026-09-17",
+      "kind": "convert",
+      "major": "19.99",
+      "rounding": "half_up",
+      "stated": {
+        "target_currency": "EUR",
+        "major": "10.22"
+      }
+    },
+    {
+      "id": "conv3",
+      "date": "2025-12-31",
+      "currency": "BGN",
+      "table": "iso4217:2026-09-17",
+      "kind": "convert",
+      "major": "1955.83",
+      "rounding": "half_up",
+      "stated": {
+        "target_currency": "EUR",
+        "major": "1000.00"
+      }
+    },
+    {
+      "id": "isk",
+      "date": "2025-12-31",
+      "currency": "ISK",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "charge",
+      "major": "5",
+      "minor": 500
+    },
+    {
+      "id": "ugx",
+      "date": "2025-12-31",
+      "currency": "UGX",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "charge",
+      "major": "5",
+      "minor": 500
+    },
+    {
+      "id": "mga",
+      "date": "2025-12-31",
+      "currency": "MGA",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "charge",
+      "major": "1000",
+      "minor": 1000
+    },
+    {
+      "id": "huf-payout",
+      "date": "2025-12-31",
+      "currency": "HUF",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "payout",
+      "minor": 1000
+    },
+    {
+      "id": "huf-charge",
+      "date": "2025-12-31",
+      "currency": "HUF",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "charge",
+      "minor": 1045
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "records": [
+    {
+      "id": "err-jpy-frac",
+      "date": "2025-12-31",
+      "currency": "JPY",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "5.5",
+      "minor": 5
+    },
+    {
+      "id": "err-usd-minor",
+      "date": "2025-12-31",
+      "currency": "USD",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "major": "12.34",
+      "minor": 1235
+    },
+    {
+      "id": "err-iqd-display",
+      "date": "2025-12-31",
+      "currency": "IQD",
+      "table": "cldr:49",
+      "kind": "display",
+      "major": "1234.567",
+      "rounding": "half_up",
+      "display": "1235"
+    },
+    {
+      "id": "err-bgn-post",
+      "date": "2026-02-01",
+      "currency": "BGN",
+      "table": "iso4217:2026-09-17",
+      "kind": "charge",
+      "minor": 100
+    },
+    {
+      "id": "err-zzz-absent",
+      "date": "2025-12-31",
+      "currency": "ZZZ",
+      "table": "cldr:49",
+      "kind": "charge",
+      "minor": 100
+    },
+    {
+      "id": "err-conv-wrong",
+      "date": "2025-12-31",
+      "currency": "BGN",
+      "table": "iso4217:2026-09-17",
+      "kind": "convert",
+      "major": "100.00",
+      "rounding": "half_up",
+      "stated": {
+        "target_currency": "EUR",
+        "major": "51.12"
+      }
+    },
+    {
+      "id": "err-conv-inverted",
+      "date": "2025-12-31",
+      "currency": "BGN",
+      "table": "iso4217:2026-09-17",
+      "kind": "convert",
+      "major": "100.00",
+      "rounding": "half_up",
+      "stated": {
+        "target_currency": "EUR",
+        "major": "51.10"
+      }
+    },
+    {
+      "id": "err-proc-isk-501",
+      "date": "2025-12-31",
+      "currency": "ISK",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "charge",
+      "minor": 501
+    },
+    {
+      "id": "err-proc-huf-payout",
+      "date": "2025-12-31",
+      "currency": "HUF",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "payout",
+      "major": "10.45",
+      "minor": 1045
+    },
+    {
+      "id": "err-proc-twd-payout",
+      "date": "2025-12-31",
+      "currency": "TWD",
+      "table": "processor:stripe-2026-12-01",
+      "kind": "payout",
+      "major": "800.45",
+      "minor": 80045
+    }
+  ]
+}

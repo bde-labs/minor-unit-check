@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m minor_unit_check samples/valid.json
+python3 -B -m minor_unit_check --json samples/valid.json >/dev/null
+status=0; python3 -B -m minor_unit_check samples/fail.json >/dev/null || status=$?
+[ "$status" -eq 1 ]
+for f in tests/fixtures/invalid_json.json tests/fixtures/unknown_table.json tests/fixtures/non_integer_minor.json tests/fixtures/unknown_currency.json tests/fixtures/bad_date.json; do
+  status=0; python3 -B -m minor_unit_check "$f" >/dev/null 2>&1 || status=$?
+  [ "$status" -eq 2 ]
+done
