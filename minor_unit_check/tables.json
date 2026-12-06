@@ -1,0 +1,6 @@
+{
+  "iso4217:2026-09-17": {"source": "ISO 4217 List One 2026-09-17 and List Three / Amendment 180", "current": {"BHD": 3, "CLF": 4, "EUR": 2, "HUF": 2, "IDR": 2, "IQD": 3, "ISK": 0, "JPY": 0, "MGA": 2, "TWD": 2, "UGX": 0, "USD": 2}, "historic": {"BGN": {"exponent": 2, "withdrawn": "2026-01-01", "parallel_until": "2026-01-31", "replaced_by": "EUR", "source": "ISO 4217 List Three & Amendment 180"}}},
+  "cldr:49": {"source": "Unicode CLDR release-49 currencyData/fractions", "digits": {"BHD": 3, "CLF": 4, "HUF": 0, "IDR": 0, "IQD": 0, "ISK": 0, "JPY": 0, "MGA": 0, "UGX": 0}, "default": 2},
+  "processor:stripe-2026-12-01": {"source": "Stripe Supported currencies documentation snapshot, 2026-12-01", "zero_decimal": ["JPY", "MGA"], "legacy_two_decimal": ["ISK", "UGX"], "payout_divisible_by_100": ["HUF", "TWD"], "standard_two_decimal": ["EUR", "USD"]},
+  "fixed_rates": {"source": "ISO 4217 Amendment 180", "BGN->EUR": {"rate": "1.95583", "effective": "2026-01-01", "parallel_until": "2026-01-31", "source": "ISO 4217 Amendment 180"}}
+}
